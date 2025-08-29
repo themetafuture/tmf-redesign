@@ -94,7 +94,7 @@
   /* Hero Slider Animations */
   .hero-slide {
     opacity: 0;
-    transform: translateY(20px);
+    /* transform: translateY(20px); */
     transition: opacity 0.6s ease, transform 0.6s ease;
   }
   
@@ -105,7 +105,7 @@
   
   .hero-slide.active .hero-stat,
   .hero-slide.active .dashboard-metric {
-    animation: fadeInUp 0.8s ease forwards;
+    /* animation: fadeInUp 0.8s ease forwards; */
   }
   
   .hero-slide.active .chart-bar {

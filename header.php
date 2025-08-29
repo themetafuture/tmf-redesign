@@ -10,9 +10,9 @@
 <body <?php body_class('min-h-screen flex flex-col'); ?>>
 <?php wp_body_open(); ?>
 
-<header class="sticky top-0 z-50 w-full border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60">
+<header id="header" class="sticky top-0 z-50 w-full border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60">
     <div class="container flex h-16 items-center mx-auto px-4">
-        <div class="mr-4 hidden md:flex">
+        <div class="mr-4 hidden lg:flex">
             <a href="<?php echo esc_url(home_url('/')); ?>" class="mr-8 flex items-center space-x-2">
                 <?php if (has_custom_logo()) : ?>
                     <?php the_custom_logo(); ?>
@@ -31,7 +31,7 @@
                         Digital Marketing
                         <i data-lucide="chevron-down" class="ml-1 h-4 w-4"></i>
                     </button>
-                    <div class="absolute top-full left-0 w-[1200px] bg-white border border-gray-200 shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                    <div class="absolute top-full left-1/2 transform -translate-x-1/2 w-full max-w-6xl bg-white border border-gray-200 shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
                         <div class="p-6 grid grid-cols-6 gap-6">
                             <div>
                                 <h3 class="text-lg font-semibold mb-3 text-gray-900 flex items-center">
@@ -150,7 +150,7 @@
                         Design & Development
                         <i data-lucide="chevron-down" class="ml-1 h-4 w-4"></i>
                     </button>
-                    <div class="absolute top-full left-0 w-[1000px] bg-white border border-gray-200 shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                    <div class="absolute top-full left-1/2 transform -translate-x-1/2 w-full max-w-4xl bg-white border border-gray-200 shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
                         <div class="p-4 grid grid-cols-4 gap-4">
                             <div>
                                 <h3 class="text-lg font-semibold mb-2 text-gray-900 flex items-center">
@@ -196,7 +196,7 @@
                         Technology
                         <i data-lucide="chevron-down" class="ml-1 h-4 w-4"></i>
                     </button>
-                    <div class="absolute top-full left-0 w-[800px] bg-white border border-gray-200 shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                    <div class="absolute top-full left-1/2 transform -translate-x-1/2 w-full max-w-3xl bg-white border border-gray-200 shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
                         <div class="p-4 grid grid-cols-4 gap-4">
                             <div>
                                 <h3 class="text-lg font-semibold mb-2 text-gray-900 flex items-center">
@@ -245,7 +245,7 @@
                         Who We Are
                         <i data-lucide="chevron-down" class="ml-1 h-4 w-4"></i>
                     </button>
-                    <div class="absolute top-full left-0 w-[800px] bg-white border border-gray-200 shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                    <div class="absolute top-full left-1/2 transform -translate-x-1/2 w-full max-w-3xl bg-white border border-gray-200 shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
                         <div class="p-4 grid grid-cols-4 gap-4">
                             <div>
                                 <h3 class="text-lg font-semibold mb-2 text-gray-900 flex items-center">
@@ -290,35 +290,16 @@
         </div>
 
         <!-- Mobile Menu Button -->
-        <button id="mobile-menu-button" class="mr-2 px-0 text-base hover:bg-transparent focus-visible:bg-transparent focus-visible:ring-0 focus-visible:ring-offset-0 md:hidden">
+        <button id="mobile-menu-button" class="mr-2 px-0 text-base hover:bg-transparent focus-visible:bg-transparent focus-visible:ring-0 focus-visible:ring-offset-0 lg:hidden">
             <i data-lucide="menu" class="h-6 w-6"></i>
             <span class="sr-only">Toggle Menu</span>
         </button>
 
-        <!-- Mobile Menu Overlay -->
-        <div id="mobile-menu-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-40 opacity-0 invisible transition-all duration-300 md:hidden">
-            <div id="mobile-menu" class="fixed left-0 top-0 h-full w-80 bg-white transform -translate-x-full transition-transform duration-300 overflow-y-auto">
-                <div class="px-7 py-4">
-                    <a href="<?php echo esc_url(home_url('/')); ?>" class="flex items-center space-x-2">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/logo.png" alt="<?php bloginfo('name'); ?>" class="h-7 w-auto">
-                    </a>
-                </div>
-                <div class="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
-                    <div class="flex flex-col space-y-3">
-                        <a href="<?php echo esc_url(home_url('/')); ?>" class="text-sm font-medium">Home</a>
-                        <div class="text-sm font-medium text-purple-600">Digital Marketing</div>
-                        <div class="text-sm font-medium text-purple-600">Design & Development</div>
-                        <div class="text-sm font-medium text-purple-600">Technology</div>
-                        <div class="text-sm font-medium text-purple-600">Who We Are</div>
-                        <a href="<?php echo esc_url(home_url('/insight')); ?>" class="text-sm font-medium">Insight</a>
-                    </div>
-                </div>
-            </div>
-        </div>
 
-        <div class="flex flex-1 items-center justify-between space-x-2 md:justify-end">
-            <div class="w-full flex-1 md:w-auto md:flex-none">
-                <a href="<?php echo esc_url(home_url('/')); ?>" class="flex items-center space-x-2 md:hidden">
+
+        <div class="flex flex-1 items-center justify-between space-x-2 lg:justify-end">
+            <div class="w-full flex-1 lg:w-auto lg:flex-none">
+                <a href="<?php echo esc_url(home_url('/')); ?>" class="flex items-center space-x-2 lg:hidden">
                     <img src="<?php echo get_template_directory_uri(); ?>/assets/images/logo.png" alt="<?php bloginfo('name'); ?>" class="h-6 w-auto">
                 </a>
             </div>
@@ -330,5 +311,30 @@
         </div>
     </div>
 </header>
+
+<!-- Mobile Menu Overlay - Placed outside header to avoid stacking context issues -->
+<div id="mobile-menu-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-[9999] opacity-0 invisible transition-all duration-300 lg:hidden" style="position: fixed !important; top: 0 !important; left: 0 !important; right: 0 !important; bottom: 0 !important; z-index: 9999 !important;">
+    <div id="mobile-menu" class="fixed left-0 top-0 h-full w-80 bg-white transform -translate-x-full transition-transform duration-300 overflow-y-auto z-[9999]" style="position: fixed !important; top: 0 !important; left: 0 !important; height: 100vh !important; width: 20rem !important; background-color: white !important; z-index: 9999 !important; transform: translateX(-100%) !important; transition: transform 0.3s ease !important;">
+        <div class="flex items-center justify-between px-7 py-4 border-b border-gray-200">
+            <a href="<?php echo esc_url(home_url('/')); ?>" class="flex items-center space-x-2">
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/logo.png" alt="<?php bloginfo('name'); ?>" class="h-7 w-auto">
+            </a>
+            <button id="mobile-menu-close" class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                <i data-lucide="x" class="h-6 w-6 text-gray-600"></i>
+                <span class="sr-only">Close Menu</span>
+            </button>
+        </div>
+        <div class="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
+            <div class="flex flex-col space-y-3">
+                <a href="<?php echo esc_url(home_url('/')); ?>" class="text-sm font-medium">Home</a>
+                <div class="text-sm font-medium text-purple-600">Digital Marketing</div>
+                <div class="text-sm font-medium text-purple-600">Design & Development</div>
+                <div class="text-sm font-medium text-purple-600">Technology</div>
+                <div class="text-sm font-medium text-purple-600">Who We Are</div>
+                <a href="<?php echo esc_url(home_url('/insight')); ?>" class="text-sm font-medium">Insight</a>
+            </div>
+        </div>
+    </div>
+</div>
 
 <main class="flex-1 w-full"><?php // Main content starts here ?>

@@ -8,6 +8,9 @@ document.addEventListener('DOMContentLoaded', function() {
         lucide.createIcons();
     }
 
+    // Header scroll behavior (commented out - using simple sticky header like Next.js)
+    // initHeaderScrollBehavior();
+
     // Hero Slider Functionality
     initHeroSlider();
 
@@ -15,19 +18,68 @@ document.addEventListener('DOMContentLoaded', function() {
     const mobileMenuButton = document.getElementById('mobile-menu-button');
     const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
     const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuClose = document.getElementById('mobile-menu-close');
+
+    function closeMobileMenu() {
+        mobileMenuOverlay.classList.add('opacity-0', 'invisible');
+        mobileMenu.style.transform = 'translateX(-100%)';
+        mobileMenuOverlay.style.opacity = '0';
+        mobileMenuOverlay.style.visibility = 'hidden';
+    }
+
+    function openMobileMenu() {
+        mobileMenuOverlay.classList.remove('opacity-0', 'invisible');
+        mobileMenu.style.transform = 'translateX(0)';
+        mobileMenuOverlay.style.opacity = '1';
+        mobileMenuOverlay.style.visibility = 'visible';
+        mobileMenuOverlay.style.display = 'block';
+    }
 
     if (mobileMenuButton && mobileMenuOverlay && mobileMenu) {
+        // Open menu button
         mobileMenuButton.addEventListener('click', function() {
-            mobileMenuOverlay.classList.toggle('opacity-0');
-            mobileMenuOverlay.classList.toggle('invisible');
-            mobileMenu.classList.toggle('-translate-x-full');
+            console.log('Mobile menu button clicked'); // Debug log
+            
+            // Toggle visibility
+            const isVisible = !mobileMenuOverlay.classList.contains('opacity-0');
+            
+            if (isVisible) {
+                closeMobileMenu();
+            } else {
+                openMobileMenu();
+            }
         });
 
+        // Close button
+        if (mobileMenuClose) {
+            mobileMenuClose.addEventListener('click', function() {
+                console.log('Mobile menu close button clicked');
+                closeMobileMenu();
+            });
+        }
+
+        // Click outside to close
         mobileMenuOverlay.addEventListener('click', function(e) {
             if (e.target === mobileMenuOverlay) {
-                mobileMenuOverlay.classList.add('opacity-0');
-                mobileMenuOverlay.classList.add('invisible');
-                mobileMenu.classList.add('-translate-x-full');
+                console.log('Clicked outside mobile menu');
+                closeMobileMenu();
+            }
+        });
+
+        // Prevent menu from closing when clicking inside the menu
+        mobileMenu.addEventListener('click', function(e) {
+            e.stopPropagation();
+        });
+
+        // Auto-close menu when resizing to desktop size
+        window.addEventListener('resize', function() {
+            // Check if screen is desktop size (1024px and above - matching Tailwind's lg breakpoint)
+            if (window.innerWidth >= 1024) {
+                // Close mobile menu if it's open
+                if (!mobileMenuOverlay.classList.contains('opacity-0')) {
+                    console.log('Screen resized to desktop - closing mobile menu');
+                    closeMobileMenu();
+                }
             }
         });
     }
@@ -214,6 +266,51 @@ function showMessage(message, type) {
     setTimeout(() => {
         messageDiv.remove();
     }, 5000);
+}
+
+// Header Scroll Behavior
+function initHeaderScrollBehavior() {
+    const header = document.getElementById('header');
+    if (!header) return;
+    
+    let lastScrollY = window.scrollY;
+    let isHeaderVisible = false;
+    
+    function updateHeaderVisibility() {
+        const currentScrollY = window.scrollY;
+        
+        // Show header when scrolling down (not on initial page load)
+        if (currentScrollY > 100) { // Show after scrolling 100px
+            if (!isHeaderVisible) {
+                header.classList.remove('-translate-y-full');
+                header.classList.add('translate-y-0');
+                isHeaderVisible = true;
+            }
+        } else {
+            // Hide header when near top
+            if (isHeaderVisible) {
+                header.classList.remove('translate-y-0');
+                header.classList.add('-translate-y-full');
+                isHeaderVisible = false;
+            }
+        }
+        
+        lastScrollY = currentScrollY;
+    }
+    
+    // Throttle scroll events for better performance
+    let scrollTimeout;
+    window.addEventListener('scroll', function() {
+        if (!scrollTimeout) {
+            scrollTimeout = setTimeout(function() {
+                updateHeaderVisibility();
+                scrollTimeout = null;
+            }, 10);
+        }
+    });
+    
+    // Initial check
+    updateHeaderVisibility();
 }
 
 // Hero Slider Functionality
