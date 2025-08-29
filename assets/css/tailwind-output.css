@@ -1477,6 +1477,10 @@ body {
   gap: 2rem;
 }
 
+.gap-5 {
+  gap: 1.25rem;
+}
+
 .space-x-1 > :not([hidden]) ~ :not([hidden]) {
   --tw-space-x-reverse: 0;
   margin-right: calc(0.25rem * var(--tw-space-x-reverse));
@@ -1787,6 +1791,11 @@ body {
 
 .bg-white\/95 {
   background-color: rgb(255 255 255 / 0.95);
+}
+
+.bg-\[\#F9FFFC\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(249 255 252 / var(--tw-bg-opacity, 1));
 }
 
 .bg-opacity-50 {
@@ -2330,6 +2339,10 @@ body {
 
 .leading-tight {
   line-height: 1.25;
+}
+
+.leading-\[28px\] {
+  line-height: 28px;
 }
 
 .text-blue-100 {
@@ -3085,6 +3098,10 @@ body {
 
   .lg\:hidden {
     display: none;
+  }
+
+  .lg\:h-6 {
+    height: 1.5rem;
   }
 
   .lg\:w-auto {
