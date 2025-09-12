@@ -33,67 +33,67 @@
                     </button>
                     <div class="absolute top-full left-1/2 transform -translate-x-1/2 w-full bg-white border border-gray-200 shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
                         <div class="p-6 grid grid-cols-5 gap-5 bg-[#F9FFFC]">
-                            <div class="bg-white rounded-2xl p-4">
-                                <div class="inline-flex items-center bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl p-3 mb-4">
+                            <div class="bg-white rounded-2xl p-3 pt-5">
+                                <div class="inline-flex items-center bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl p-3 mb-4 ml-2">
                                     <i data-lucide="search" class="h-6 w-6 text-white"></i>
                                 </div>
-                                <h3 class="text-lg font-semibold mb-4 text-gray-900 flex items-center">Organic Search</h3>
-                                <div class="space-y-2">
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/seo-strategy')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">SEO Strategy</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/keyword-research')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Keyword Research</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/on-page-optimization')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">On-Page Optimization</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/off-page-optimization')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Off-Page Optimization</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/technical-seo')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Technical SEO</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/local-seo')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Local SEO</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/ecommerce-seo')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">eCommerce SEO</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/seo-audits')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">SEO Audits</a>
+                                <h3 class="text-lg font-semibold mb-[14px] text-gray-900 flex items-center ml-2">Organic Search</h3>
+                                <div class="">
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/seo-strategy')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">SEO Strategy</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/keyword-research')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Keyword Research</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/on-page-optimization')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">On-Page Optimization</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/off-page-optimization')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Off-Page Optimization</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/technical-seo')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Technical SEO</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/local-seo')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Local SEO</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/ecommerce-seo')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">eCommerce SEO</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/organic-search/seo-audits')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">SEO Audits</a>
                                 </div>
                             </div>
 
-                            <div class="bg-white rounded-2xl p-4">
-                                <div class="inline-flex items-center bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl p-3 mb-4">
+                            <div class="bg-white rounded-2xl p-3 pt-5">
+                                <div class="inline-flex items-center bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl p-3 mb-4 ml-2">
                                     <i data-lucide="megaphone" class="h-6 w-6 text-white"></i>
                                 </div>
-                                <h3 class="text-lg font-semibold mb-4 text-gray-900 flex items-center">Digital Advertising</h3>
-                                <div class="space-y-2">
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/ppc-management')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">PPC Management</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/google-ads')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Google Ads</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/social-media-advertising')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Social Media Advertising</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/display-advertising')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Display Advertising</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/remarketing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Remarketing</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/ecommerce-advertising')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Ecommerce Advertising</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/video-advertising')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Video Advertising</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/advertising-strategy')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Advertising Strategy</a>
+                                <h3 class="text-lg font-semibold mb-[14px] text-gray-900 flex items-center ml-2">Digital Advertising</h3>
+                                <div class="">
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/ppc-management')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">PPC Management</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/google-ads')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Google Ads</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/social-media-advertising')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Social Media Advertising</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/display-advertising')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Display Advertising</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/remarketing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Remarketing</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/ecommerce-advertising')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Ecommerce Advertising</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/video-advertising')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Video Advertising</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/digital-advertising/advertising-strategy')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Advertising Strategy</a>
                                 </div>
                             </div>
 
                             <div class="bg-white rounded-2xl p-4">
-                                <div class="inline-flex items-center bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl p-3 mb-4">
+                                <div class="inline-flex items-center bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl p-3 mb-4 ml-2">
                                     <i data-lucide="file-pen-line" class="h-6 w-6 text-white"></i>
                                 </div>
-                                <h3 class="text-lg font-semibold mb-4 text-gray-900 flex items-center">Content Production</h3>
+                                <h3 class="text-lg font-semibold mb-[14px] text-gray-900 flex items-center ml-2">Content Production</h3>
                                 <div class="space-y-2">
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/website-content-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Website Content Writing</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/blog-article-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Blog / Article Writing</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/product-copy-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Product Copy Writing</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/ecommerce-content-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">eCommerce Content Writing</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/seo-content-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">SEO Content Writing</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/social-media-content-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Social Media Content Writing</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/email-marketing-content-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Email Marketing Content Writing</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/multi-media-production')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Multi Media Production</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/website-content-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Website Content Writing</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/blog-article-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Blog / Article Writing</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/product-copy-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Product Copy Writing</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/ecommerce-content-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">eCommerce Content Writing</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/seo-content-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">SEO Content Writing</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/social-media-content-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Social Media Content Writing</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/email-marketing-content-writing')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Email Marketing Content Writing</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/content-production/multi-media-production')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Multi Media Production</a>
                                 </div>
                             </div>
 
                             <div class="bg-white rounded-2xl p-4">
-                                <div class="inline-flex items-center bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl p-3 mb-4">
+                                <div class="inline-flex items-center bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl p-3 mb-4 ml-2">
                                     <i data-lucide="chart-no-axes-combined" class="h-6 w-6 text-white"></i>
                                 </div>
-                                <h3 class="text-lg font-semibold mb-4 text-gray-900 flex items-center">Analytics & Tools</h3>
+                                <h3 class="text-lg font-semibold mb-[14px] text-gray-900 flex items-center ml-2">Analytics & Tools</h3>
                                 <div class="space-y-2">
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/analytics-tools/conversion-rate-optimization')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Conversion Rate Optimization</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/analytics-tools/web-analytics')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Web Analytics</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/analytics-tools/data-visualization')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Data Visualization</a>
-                                    <a href="<?php echo esc_url(home_url('/digital-marketing/analytics-tools/reporting-analysis')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded">Reporting & Analysis</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/analytics-tools/conversion-rate-optimization')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Conversion Rate Optimization</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/analytics-tools/web-analytics')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Web Analytics</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/analytics-tools/data-visualization')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Data Visualization</a>
+                                    <a href="<?php echo esc_url(home_url('/digital-marketing/analytics-tools/reporting-analysis')); ?>" class="block text-gray-600 hover:text-purple-600 hover:bg-purple-50 transition-colors rounded p-2">Reporting & Analysis</a>
                                 </div>
                             </div>
 

@@ -406,7 +406,7 @@ function initHeroSlider() {
                 if (isAutoPlaying) {
                     startAutoPlay();
                 }
-            }, 3000);
+            }, 6000);
         });
     });
 

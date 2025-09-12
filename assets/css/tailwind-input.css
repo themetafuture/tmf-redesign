@@ -2,12 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
-}
-
 @layer base {
   :root {
     --background: 0 0% 100%;
@@ -79,9 +73,7 @@
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
-}
 
-@layer base {
   * {
     @apply border-border;
   }
@@ -130,9 +122,21 @@
   .banner-nav-button:hover::before {
     transform: translateX(100%);
   }
+
+  .animate-scroll-slow {
+    animation: scroll-horizontal 60s linear infinite;
+  }
+  
+  .animate-scroll-slow:hover {
+    animation-play-state: paused;
+  }
 }
 
 @layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
   @keyframes fadeInUp {
     from {
       opacity: 0;
@@ -161,5 +165,10 @@
   
   .animate-grow-up {
     animation: growUp 0.8s ease forwards;
+  }
+
+  @keyframes scroll-horizontal {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
   }
 }
