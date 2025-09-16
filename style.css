@@ -1,0 +1,25 @@
+/*
+Theme Name: The Meta Future (Cursor)
+Description: A modern digital marketing agency WordPress theme with Tailwind CSS
+Version: 1.0
+Author: The Meta Future Team
+*/
+
+/* Main Tailwind CSS is loaded via functions.php */
+
+/* WordPress-specific styles that complement Tailwind */
+.wp-block-group {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom logo fixes */
+.custom-logo {
+  max-height: 48px;
+  width: auto;
+}
